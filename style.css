@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.f {
+    width: 400px;
+    border: none;
+    background-image: linear-gradient( rgb(0, 127, 168), rgb(133, 192, 39));
+    border-radius: 40px;
+}
+/* Container styling */
+.contact-form-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+   font-family: "Caveat Brush", cursive;
+}
+/* Grouping labels and inputs */
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+/* Styling the input boxes */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px; /* Rounded corners */
+  box-sizing: border-box; /* Ensures padding doesn't break width */
+  font-size: 16px;
+}
+/* The "Glow" effect when you click into a box */
+input:focus, 
+textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+/* Button styling */
+.submit-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 18px;
+  transition: background 0.3s ease;
+}
+.submit-btn:hover {
+  background-color: #0056b3;
+}
